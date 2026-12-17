@@ -6765,7 +6765,7 @@
             "type": "string",
             "minLength": 2,
             "maxLength": 200,
-            "description": "City-level geo-targeting: a Google canonical place name such as `Austin,Texas,United States` (SearchAPI's `location`). Encoded into Google's `uule` (`w+` form), which localizes results to that city. Set `gl` to the place's country. Cannot be combined with `uule`."
+            "description": "City-level geo-targeting: a Google canonical place name such as `Austin,Texas,United States`. Encoded into Google's `uule` (`w+` form), which localizes results to that city. Set `gl` to the place's country. Cannot be combined with `uule`."
           }
         },
         "required": [
@@ -9274,38 +9274,6 @@
       }
     },
     {
-      "name": "centris_search",
-      "title": "Centris for-sale listings",
-      "description": "One page (20) of Centris residential for-sale listings in Quebec: price, address, city, type, beds, baths, coordinates and the detail link. Pass a Centris thumbnail URL or omit it for the province-wide list. Can take several seconds. Costs 2 credits.",
-      "inputSchema": {
-        "type": "object",
-        "properties": {
-          "url": {
-            "type": "string",
-            "format": "uri",
-            "minLength": 1,
-            "maxLength": 2083,
-            "description": "A centris.ca thumbnail search URL; omit for all Quebec residential for-sale listings."
-          },
-          "limit": {
-            "type": "integer",
-            "minimum": 1,
-            "maximum": 20,
-            "default": 20,
-            "description": "Maximum listings to return (one page)."
-          }
-        },
-        "required": [],
-        "additionalProperties": false
-      },
-      "annotations": {
-        "title": "Centris for-sale listings",
-        "readOnlyHint": true,
-        "destructiveHint": false,
-        "openWorldHint": true
-      }
-    },
-    {
       "name": "redfin_property",
       "title": "Redfin property detail",
       "description": "One Redfin listing: price, status, facts, MLS id, description, agents and photos. Can take several seconds. Costs 2 credits.",
@@ -9354,33 +9322,6 @@
       },
       "annotations": {
         "title": "Zillow property detail",
-        "readOnlyHint": true,
-        "destructiveHint": false,
-        "openWorldHint": true
-      }
-    },
-    {
-      "name": "centris_property",
-      "title": "Centris property detail",
-      "description": "One Centris listing: price, address, type, description and photos. Costs 2 credits.",
-      "inputSchema": {
-        "type": "object",
-        "properties": {
-          "url": {
-            "type": "string",
-            "format": "uri",
-            "minLength": 1,
-            "maxLength": 2083,
-            "description": "https://www.centris.ca/en/houses~for-sale~drummondville/14123365"
-          }
-        },
-        "required": [
-          "url"
-        ],
-        "additionalProperties": false
-      },
-      "annotations": {
-        "title": "Centris property detail",
         "readOnlyHint": true,
         "destructiveHint": false,
         "openWorldHint": true
@@ -10082,5 +10023,5 @@
       }
     }
   ],
-  "version": "1.1.0"
+  "version": "1.1.1"
 }

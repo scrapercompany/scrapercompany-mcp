@@ -12,7 +12,7 @@ This is a **remote** MCP server: there is nothing to install or run. This reposi
 - **Server URL:** `https://api.scrapercompany.com/mcp` (Streamable HTTP). Plain `/mcp` is the default set of 24 hotel and flight tools; add groups with `/mcp/g/default,reviews` or use `/mcp/g/travel` (55 read-only travel tools) or `/mcp/g/all` (everything).
 - **Sign-in:** OAuth 2.1 in the browser, or an API key in the `x-api-key` header
 - **Official MCP Registry:** `com.scrapercompany/travel-data`
-- **Docs:** [scrapercompany.com/docs/mcp](https://scrapercompany.com/docs/mcp) · **Pricing:** [scrapercompany.com/pricing](https://scrapercompany.com/pricing)
+- **Docs:** [scrapercompany.com/docs/mcp](https://scrapercompany.com/docs/mcp?utm_source=github&utm_medium=referral&utm_campaign=scrapercompany-mcp) · **Pricing:** [scrapercompany.com/pricing](https://scrapercompany.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=scrapercompany-mcp)
 - **Listings:** [LobeHub](https://lobehub.com/mcp/scrapercompany) · [cursor.directory](https://cursor.directory/plugins/scrapercompany)
 
 ## What you can ask
@@ -152,7 +152,7 @@ Every tool belongs to a group. A long tool list costs your agent context in ever
 | `video` | YouTube search, video details, transcripts, comments, channels |
 | `apps` | Google Play and Apple App Store |
 | `shopping` | Amazon, Walmart, Target, Google Shopping, TikTok Shop and Shopify |
-| `property` | Property listings for sale or rent (Domain, Redfin, Zillow, Centris) |
+| `property` | Property listings for sale or rent (Domain, Redfin and Zillow) |
 | `companies` | SEC filings, financials, insider trades, earnings calendar, businesses for sale |
 | `marketplace` | Craigslist, Kijiji, Karrot and Etsy listings |
 | `events` | Ticket search across SeatGeek, Ticketmaster and StubHub |
@@ -186,11 +186,11 @@ The Savoy, 2026-11-06, 1 night, 2 adults, GBP
 
 [`examples/scrapercompany_mcp.py`](examples/scrapercompany_mcp.py) is the whole client: one JSON-RPC POST per tool call. The server is stateless, so there is no session to open first.
 
-Hotel owners can also request a [free rate parity check](https://scrapercompany.com/free-rate-parity-check) without writing any code.
+Hotel owners can also request a [free rate parity check](https://scrapercompany.com/free-rate-parity-check?utm_source=github&utm_medium=referral&utm_campaign=scrapercompany-mcp) without writing any code.
 
 ## Pricing
 
-Plans start at $49 a month for 40,000 credits, and credit packs start at $15. A tool call costs the same as the REST API call it wraps. See [pricing](https://scrapercompany.com/pricing) and the [credit cost of every call](https://scrapercompany.com/docs/credits).
+Plans start at $49 a month for 40,000 credits, and a one-time credit pack is $20 for 10,000 credits. A tool call costs the same as the REST API call it wraps. See [pricing](https://scrapercompany.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=scrapercompany-mcp) and the [credit cost of every call](https://scrapercompany.com/docs/credits?utm_source=github&utm_medium=referral&utm_campaign=scrapercompany-mcp).
 
 ## Security
 
@@ -200,8 +200,8 @@ Plans start at $49 a month for 40,000 credits, and credit packs start at $15. A 
 
 ## Support
 
-support@scrapercompany.com · [Status](https://status.scrapercompany.com/status) · [REST API docs](https://scrapercompany.com/docs)
+support@scrapercompany.com · [Status](https://status.scrapercompany.com/status) · [REST API docs](https://scrapercompany.com/docs?utm_source=github&utm_medium=referral&utm_campaign=scrapercompany-mcp)
 
 ## License
 
-The configuration files and examples in this repository are MIT licensed. Use of the ScraperCompany service is governed by its [Terms of Service](https://scrapercompany.com/terms).
+The configuration files and examples in this repository are MIT licensed. Use of the ScraperCompany service is governed by its [Terms of Service](https://scrapercompany.com/terms?utm_source=github&utm_medium=referral&utm_campaign=scrapercompany-mcp).
