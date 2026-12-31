@@ -9,11 +9,12 @@
 
 This is a **remote** MCP server: there is nothing to install or run. This repository holds the connection settings for each client and a few short examples. The server itself is hosted by ScraperCompany.
 
-- **Server URL:** `https://api.scrapercompany.com/mcp` (Streamable HTTP). Plain `/mcp` is the default set of 24 hotel and flight tools; add groups with `/mcp/g/default,reviews` or use `/mcp/g/travel` (55 read-only travel tools) or `/mcp/g/all` (everything).
+- **Code Mode MCP (recommended for coding agents):** `https://api.scrapercompany.com/mcp/code` — exposes just **4 compact tools** (`search_endpoints`, `get_endpoint_docs`, `execute`, `whoami`) in ~650 tokens, covering all **590+ live endpoints** across 260+ data sources without bloating agent context.
+- **Curated Tool Groups:** `https://api.scrapercompany.com/mcp` (default 24 core hotel & flight tools), `https://mcp.scrapercompany.com/mcp` or `/mcp/g/travel` (55 read-only travel tools), `/mcp/g/travel,serp,web`, or `/mcp/g/all`.
 - **Sign-in:** OAuth 2.1 in the browser, or an API key in the `x-api-key` header
 - **Official MCP Registry:** `com.scrapercompany/travel-data`
-- **Docs:** [scrapercompany.com/docs/mcp](https://scrapercompany.com/docs/mcp) · **Pricing:** [scrapercompany.com/pricing](https://scrapercompany.com/pricing)
-- **Listings:** [LobeHub](https://lobehub.com/mcp/scrapercompany) · [cursor.directory](https://cursor.directory/plugins/scrapercompany)
+- **Docs:** [scrapercompany.com/docs/mcp](https://scrapercompany.com/docs/mcp) · **SDKs & CLI:** [Node/TS](https://github.com/scrapercompany/scrapercompany-node) · [Python](https://github.com/scrapercompany/scrapercompany-python) · [CLI](https://github.com/scrapercompany/scrapercompany-cli) · **Zero-Key Sandbox:** `https://api.scrapercompany.com/v1/sandbox`
+- **Pricing:** [scrapercompany.com/pricing](https://scrapercompany.com/pricing) · **Listings:** [LobeHub](https://lobehub.com/mcp/scrapercompany) · [cursor.directory](https://cursor.directory/plugins/scrapercompany)
 
 ## What you can ask
 
@@ -65,7 +66,31 @@ Copy [`.vscode/mcp.json`](.vscode/mcp.json) into your project. VS Code asks for 
 
 ### ChatGPT
 
-In developer mode, add an MCP server app with the URL `https://api.scrapercompany.com/mcp/g/default`, choose OAuth, and leave the client fields empty: the client registers itself.
+In developer mode, add an MCP server app with the URL `https://api.scrapercompany.com/mcp/g/default` (or `https://api.scrapercompany.com/mcp/code`), choose OAuth, and leave the client fields empty: the client registers itself.
+
+### OpenAI Codex CLI
+
+```bash
+codex mcp add scrapercompany --url https://api.scrapercompany.com/mcp/code
+```
+
+### Google Antigravity
+
+```bash
+agy mcp add --type http scrapercompany https://api.scrapercompany.com/mcp/code --header "x-api-key: $SCRAPERCOMPANY_API_KEY"
+```
+
+### Gemini CLI
+
+```bash
+gemini mcp add --transport http scrapercompany https://api.scrapercompany.com/mcp/code --header "x-api-key: $SCRAPERCOMPANY_API_KEY"
+```
+
+### Windsurf, OpenCode & Cline
+
+- **Windsurf** (`~/.codeium/windsurf/mcp_config.json`): set `"serverUrl": "https://api.scrapercompany.com/mcp/code"` with `"headers": { "x-api-key": "${SCRAPERCOMPANY_API_KEY}" }`.
+- **OpenCode** (`opencode.json`): `"mcp": { "scrapercompany": { "type": "remote", "url": "https://api.scrapercompany.com/mcp/code", "headers": { "x-api-key": "{env:SCRAPERCOMPANY_API_KEY}" } } }`.
+- **Cline** (`cline_mcp_settings.json`): set `"url": "https://api.scrapercompany.com/mcp/code"`, `"type": "streamableHttp"`, and `"headers": { "x-api-key": "${SCRAPERCOMPANY_API_KEY}" }`.
 
 ### Clients that only run local servers
 
