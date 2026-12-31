@@ -34,7 +34,7 @@ This is a **remote** MCP server: there is nothing to install or run. This reposi
 
 ## Connect
 
-New accounts get 250 free credits, charged at the published rate, with no card. Clients that support OAuth sign you in through the browser, so they need no key. For the others, create a key in the [dashboard](https://api.scrapercompany.com/dashboard).
+New accounts get 50 free credits with no card, charged at the published rate, and 500 more for adding a card ($0 charge). Clients that support OAuth sign you in through the browser, so they need no key. For the others, create a key in the [dashboard](https://api.scrapercompany.com/dashboard).
 
 ### Claude (claude.ai, Claude Desktop, mobile)
 
